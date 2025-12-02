@@ -1,0 +1,67 @@
+Testes Automatizados com Cypress
+
+Este repositório contém um formulário de cadastro simples desenvolvido em HTML, CSS e JavaScript, acompanhado de um conjunto de testes automatizados utilizando Cypress.
+
+Os testes validam o funcionamento das principais regras do formulário, como campos obrigatórios, validação de email, comparação de senhas e mensagem de sucesso.
+
+📁 Estrutura do Projeto
+|-- cypress/
+|   |-- e2e/
+|   |   |-- cadastro.cy.js       
+|
+|-- index.html                   
+|-- estilo.css                   
+|-- script.js                    
+|-- cypress.config.js           
+|-- package.json                  
+|-- README.md                    
+
+ 1. Pré-requisitos
+
+Antes de rodar o projeto, instale:
+
+Node.js (versão 16+)
+
+npm (instalado junto com o Node)
+
+Um servidor local simples (ex.: live-server)
+
+ 2. Instalação do Cypress
+
+Após clonar ou baixar este repositório, execute:
+
+npm install
+
+
+Isso instalará o Cypress e as dependências do projeto.
+
+ 3. Rodando a aplicação local
+
+O projeto funciona em HTML puro, portanto é necessário um servidor local simples.
+
+Instale o live-server globalmente (se ainda não tiver):
+
+npm install -g live-server
+
+
+Execute o servidor na raiz do projeto:
+
+live-server .
+
+
+A página abrirá automaticamente em:
+
+http://127.0.0.1:8080
+
+4. Executando os testes
+🔹 Abrir a interface do Cypress:
+npx cypress open
+
+
+Selecione E2E Testing, escolha seu navegador e clique no arquivo de testes.
+
+🔹 Rodar diretamente pelo terminal:
+npx cypress run
+
+
+ 
